@@ -123,7 +123,7 @@ public static class ConflictingPluginsChecks
 
     internal sealed class BossModCheck(bool reborn = false)
         : ConflictCheck(!reborn
-            ? new BossModIPC("BossMod", new Version(0, 3, 1, 0))
+            ? new BossModIPC("BossMod", new Version(7, 5, 7, 16))
             : new BossModIPC("BossModReborn", new Version(7, 2, 5, 90)))
     {
         private DateTime? _conflictFirstSeen;
@@ -176,7 +176,7 @@ public static class ConflictingPluginsChecks
             TargetingSettingConflicted = IPC.IsAutoTargetingEnabled(isReborn) &&
                 AutoRotationController.cfg.DPSRotationMode != DPSRotationMode.Manual;
 
-            RetargetingConflicted = isReborn && IPC.IsSmartTargetEnabled();
+            RetargetingConflicted = IPC.IsSmartTargetEnabled(isReborn);
 
             // Check for a queue conflict
             QueueSettingConflicted = isReborn ? IPC.IsUsingCustomQueuingReborn() : IPC.IsUsingCustomQueuing();

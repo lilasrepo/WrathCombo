@@ -29,23 +29,14 @@ namespace WrathCombo.Core;
 /// <summary> This class facilitates action+icon replacement. </summary>
 internal sealed class ActionReplacer : IDisposable
 {
-    public delegate uint GetActionDelegate(IntPtr actionManager, uint actionID);
-
     public readonly List<CustomCombo> CustomCombos;
-    public readonly Hook<GetActionDelegate> getActionHook;
+    public readonly Hook<ActionManager.Delegates.GetAdjustedActionId> getActionHook;
     public bool ActionReplacingEnabled => getActionHook.IsEnabled;
     private readonly Hook<IsActionReplaceableDelegate> isActionReplaceableHook;
-
     public readonly Dictionary<uint, uint> LastActionInvokeFor = [];
 
-    /// <summary>
-    ///     Critical for the hook, do not remove or modify.
-    /// </summary>
-    // ReSharper disable once FieldCanBeMadeReadOnly.Local
-    private IntPtr _actionManager = IntPtr.Zero;
-
     /// <summary> Initializes a new instance of the <see cref="ActionReplacer" /> class. </summary>
-    public ActionReplacer()
+    public unsafe ActionReplacer()
     {
         CustomCombos = Assembly.GetAssembly(typeof(CustomCombo))!.GetTypes()
             .Where(t => !t.IsAbstract && t.BaseType == typeof(CustomCombo))
@@ -54,9 +45,7 @@ internal sealed class ActionReplacer : IDisposable
             .OrderByDescending(x => x.Preset)
             .ToList();
 
-        // ReSharper disable once RedundantCast
-        // Must keep the nint cast
-        getActionHook = Svc.Hook.HookFromAddress<GetActionDelegate>((nint)ActionManager.Addresses.GetAdjustedActionId.Value, GetAdjustedActionDetour);
+        getActionHook = Svc.Hook.HookFromAddress<ActionManager.Delegates.GetAdjustedActionId>((nint)ActionManager.Addresses.GetAdjustedActionId.Value, GetAdjustedActionDetour);
         isActionReplaceableHook = Svc.Hook.HookFromAddress<IsActionReplaceableDelegate>(Service.Address.IsActionIdReplaceable, IsActionReplaceableDetour);
 
         if (Service.Configuration.ActionChanging)
@@ -74,19 +63,19 @@ internal sealed class ActionReplacer : IDisposable
         isActionReplaceableHook.Dispose();
     }
 
-    private ulong IsActionReplaceableDetour(uint actionID)
+    private bool IsActionReplaceableDetour(uint actionID)
     {
         if (actionID >= All.SingleTargetDPS && Service.Configuration.CustomActionSettings.AlwaysShowIcon)
-            return 0;
+            return false;
 
-        return 1;
+        return true;
     }
 
     /// <summary> Calls the original hook. </summary>
     /// <param name="actionID"> Action ID. </param>
     /// <returns> The result from the hook. </returns>
-    internal uint OriginalHook(uint actionID) =>
-        getActionHook.Original(_actionManager, actionID);
+    internal unsafe uint OriginalHook(uint actionID) =>
+        getActionHook.Original(ActionManager.Instance(), actionID);
 
     public void EnableActionReplacingIfRequired()
     {
@@ -110,16 +99,12 @@ internal sealed class ActionReplacer : IDisposable
     ///     delegate, but is not used in the method.<br />
     ///     Do not remove or modify the <see langword="IntPtr" /> parameter.
     /// </remarks>
-    private uint GetAdjustedActionDetour(IntPtr _, uint actionID)
+    private unsafe uint GetAdjustedActionDetour(ActionManager* actionManager, uint actionID)
     {
         try
         {
             if (FilteredCombos is null)
                 UpdateFilteredCombos();
-
-            // Bail if not wanting to replace actions in this manner
-            if (!Player.Available)
-                return OriginalHook(actionID);
 
             // Only refresh every so often
             if (!EzThrottler.Throttle("Actions" + actionID,
@@ -148,9 +133,6 @@ internal sealed class ActionReplacer : IDisposable
         try
         {
             if (ClassLocked() ||
-                Player.Object is null ||
-                !GenericHelpers.IsScreenReady() ||
-                !Svc.ClientState.IsLoggedIn ||
                 (DisabledJobsPVE.Any(x => x == Player.Job) && !Svc.ClientState.IsPvP) ||
                 (DisabledJobsPVP.Any(x => x == Player.Job) && Svc.ClientState.IsPvP))
                 return OriginalHook(actionID);
@@ -213,7 +195,7 @@ internal sealed class ActionReplacer : IDisposable
         return false;
     }
 
-    private delegate ulong IsActionReplaceableDelegate(uint actionID);
+    private delegate bool IsActionReplaceableDelegate(uint actionID);
 
     #region Restrict combos to current job
 
@@ -244,13 +226,11 @@ internal sealed class ActionReplacer : IDisposable
                 // Job Specific - Match against the upgraded job
                 _ => presetData.JobInfo.Job == upgradedJob
             };
-        });
-
-        var filteredCombos = FilteredCombos as CustomCombo[] ?? FilteredCombos.ToArray();
+        }).ToList();
 
         Svc.Log.Debug(
-            $"Now running {filteredCombos.Length} combos\n" +
-            string.Join("\n", filteredCombos.Select(x => x.Preset.Attributes().Name)));
+            $"Now running {FilteredCombos.Count()} combos\n" +
+            string.Join("\n", FilteredCombos.Select(x => x.Preset.Attributes().Name)));
     }
 
     #endregion

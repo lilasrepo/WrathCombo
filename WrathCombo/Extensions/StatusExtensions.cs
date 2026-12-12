@@ -1,4 +1,4 @@
-#region References
+﻿#region References
 using Dalamud.Game.ClientState.Objects.Types;
 using Dalamud.Game.ClientState.Statuses;
 using ECommons.DalamudServices;
@@ -96,6 +96,10 @@ namespace WrathCombo.Extensions
                 ulong? sourceId = !anyOwner ? Player.Object?.GameObjectId : null;
                 return Service.ComboCache.GetStatus(id, chara, sourceId);
             }
+
+            [MethodImpl(MethodImplOptions.AggressiveInlining)]
+            // Stops the ambiguity issues with ECommons
+            public bool HasStatus(uint id) => chara.HasStatus(id, false);
 
             [MethodImpl(MethodImplOptions.AggressiveInlining)]
             public bool HasStatus(uint id, bool anyOwner = false) =>
@@ -269,6 +273,9 @@ namespace WrathCombo.Extensions
         /// </summary>
         extension(IGameObject? obj)
         {
+            // Stops the ambiguity issues with ECommons
+            public bool HasStatus(uint id) => obj.HasStatus(id, false);
+
             public Dalamud.Game.ClientState.Statuses.Status? Status(uint id, bool anyOwner = false) =>
                 (obj as IBattleChara).Status(id, anyOwner);
 

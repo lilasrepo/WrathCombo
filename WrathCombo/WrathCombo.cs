@@ -141,12 +141,12 @@ public sealed partial class WrathCombo : IDalamudPlugin
         ActionRequestIPCProvider.ResetAllRequests();
         UpcomingPositionalHintService.Reset();
         CustomComboFunctions.CleanupExpiredLineOfSightCache();
-        TM.DelayNext(1000);
         TM.Enqueue(() =>
         {
             if (!Player.Available)
                 return false;
 
+            Service.ActionReplacer.UpdateFilteredCombos();
             P.ActionRetargeting.ClearCachedRetargets();
             if (onJobChange)
                 PvEFeatures.OpenToCurrentJob(true);
@@ -155,7 +155,6 @@ public sealed partial class WrathCombo : IDalamudPlugin
                 WrathOpener.CurrentOpener?.CacheReady = false;
                 WrathOpener.CurrentOpener?.ResetOpener(); //Clears opener values, just in case
                 WrathOpener.SelectOpener();
-                Service.ActionReplacer.UpdateFilteredCombos();
                 Svc.Framework.RunOnTick(Provider.BuildCachesAction());
                 P.IPCSearch.UpdateActiveJobPresets();
                 P.IPC.Leasing.SuspendLeases(CancellationReason.JobChanged);
@@ -233,12 +232,16 @@ public sealed partial class WrathCombo : IDalamudPlugin
         RegisterCommands();
 
         DtrBarEntry ??= Svc.DtrBar.Get("Wrath Combo");
-        DtrBarEntry.OnClick = _ =>
+        DtrBarEntry.OnClick = (c) =>
         {
-            AutoRotationController.ToggleAutoRotation(!Service.Configuration.RotationConfig.Enabled);
+            if (c.ClickType == MouseClickType.Right)
+                HandleOpenCommand(tab: ConfigWindow.OpenWindow, forceOpen: true);
+            else
+                AutoRotationController.ToggleAutoRotation(!Service.Configuration.RotationConfig.Enabled);
         };
         DtrBarEntry.Tooltip = new SeString(
-        new TextPayload("Click to toggle Wrath Combo's Auto-Rotation.\n"),
+        new TextPayload("Left Click to toggle Wrath Combo's Auto-Rotation.\n"),
+        new TextPayload("Right Click to toggle Wrath Combo's UI.\n"),
         new TextPayload("Disable this icon in /xlsettings -> Server Info Bar"));
 
         OpenerDtr ??= Svc.DtrBar.Get("Wrath Combo Opener");

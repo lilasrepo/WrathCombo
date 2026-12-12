@@ -473,7 +473,7 @@ internal class Presets : ConfigWindow
                             var val = P.CustomActions.HoveredSlot.Value;
                             RaptureHotbarModule.Instance()->Hotbars[val.Hotbar].Slots[val.Slot].Set(RaptureHotbarModule.HotbarSlotType.Action, act);
                             var actualSlot = RaptureHotbarModule.Instance()->Hotbars[val.Hotbar].Slots[val.Slot];
-                            RaptureHotbarModule.Instance()->WriteSavedSlot(Player.JobId, (uint)val.Hotbar, (uint)val.Slot, &actualSlot, false, false);
+                            RaptureHotbarModule.Instance()->WriteSavedSlot(Player.JobId, (uint)val.Hotbar, (uint)val.Slot, &actualSlot, false, CustomComboFunctions.InPvP());
                         }
                     }
                     SelectedAction = null;
@@ -562,7 +562,8 @@ internal class Presets : ConfigWindow
             foreach (var icon in icons)
             {
                 var img = customEnabled ? P.CustomActions.Manager.IconTextures[icon].GetWrapOrDefault() : Svc.Texture.GetFromGameIcon(new(icon)).GetWrapOrEmpty();
-                ImGui.Image(img.Handle, (new Vector2(30f)) * ImGui.GetIO().FontGlobalScale);
+                if (img is not null)
+                    ImGui.Image(img.Handle, (new Vector2(30f)) * ImGui.GetIO().FontGlobalScale);
                 var indexOfIcon = icons.IndexOf(icon);
                 var skillName = actionNames[indexOfIcon];
                 if (ImGui.IsItemHovered())
