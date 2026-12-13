@@ -1,120 +1,285 @@
 <?xml version="1.0" encoding="utf-8"?>
 <root>
-  <!-- 
-    Microsoft ResX Schema 
-    
-    Version 2.0
-    
-    The primary goals of this format is to allow a simple XML format 
-    that is mostly human readable. The generation and parsing of the 
-    various data types are done through the TypeConverter classes 
-    associated with the data types.
-    
-    Example:
-    
-    ... ado.net/XML headers & schema ...
-    <resheader name="resmimetype">text/microsoft-resx</resheader>
-    <resheader name="version">2.0</resheader>
-    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
-    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
-    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
-    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
-    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
-        <value>[base64 mime encoded serialized .NET Framework object]</value>
-    </data>
-    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
-        <comment>This is a comment</comment>
-    </data>
-                
-    There are any number of "resheader" rows that contain simple 
-    name/value pairs.
-    
-    Each data row contains a name, and value. The row also contains a 
-    type or mimetype. Type corresponds to a .NET class that support 
-    text/value conversion through the TypeConverter architecture. 
-    Classes that don't support this are serialized and stored with the 
-    mimetype set.
-    
-    The mimetype is used for serialized objects, and tells the 
-    ResXResourceReader how to depersist the object. This is currently not 
-    extensible. For a given mimetype the value must be set accordingly:
-    
-    Note - application/x-microsoft.net.object.binary.base64 is the format 
-    that the ResXResourceWriter will generate, however the reader can 
-    read any of the formats listed below.
-    
-    mimetype: application/x-microsoft.net.object.binary.base64
-    value   : The object must be serialized with 
-            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
-            : and then encoded with base64 encoding.
-    
-    mimetype: application/x-microsoft.net.object.soap.base64
-    value   : The object must be serialized with 
-            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
-            : and then encoded with base64 encoding.
-
-    mimetype: application/x-microsoft.net.object.bytearray.base64
-    value   : The object must be serialized into a byte array 
-            : using a System.ComponentModel.TypeConverter
-            : and then encoded with base64 encoding.
-    -->
-  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" />
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string" />
-              <xsd:attribute name="type" type="xsd:string" />
-              <xsd:attribute name="mimetype" type="xsd:string" />
-              <xsd:attribute ref="xml:space" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string" />
-              <xsd:attribute name="name" type="xsd:string" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
-              <xsd:attribute ref="xml:space" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" />
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>2.0</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Checkbox_BypassFATETargets" xml:space="preserve">
+    <value>僅在戰鬥中繞過危命任務目標</value>
+  </data>
+  <data name="Checkbox_BypassQuestTargets" xml:space="preserve">
+    <value>僅在戰鬥中繞過任務目標</value>
+  </data>
+  <data name="Checkbox_BypassSelfUse" xml:space="preserve">
+    <value>當連擊建議自用技能時繞過</value>
+  </data>
+  <data name="Checkbox_DisableInstanceExit" xml:space="preserve">
+    <value>離開副本內容後停用</value>
+  </data>
+  <data name="Checkbox_EnableAutoRotation" xml:space="preserve">
+    <value>啟用自動循環</value>
+  </data>
+  <data name="Checkbox_EnableInstancedEnter" xml:space="preserve">
+    <value>在副本內容中自動啟用</value>
+  </data>
+  <data name="Checkbox_EnforceBestAoETarget" xml:space="preserve">
+    <value>強制選擇最佳 AoE 目標</value>
+  </data>
+  <data name="Checkbox_OnlyInCombat" xml:space="preserve">
+    <value>僅在戰鬥中</value>
+  </data>
+  <data name="Label_DamageSettings" xml:space="preserve">
+    <value>輸出設定</value>
+  </data>
+  <data name="HelpText_AoETargetCount" xml:space="preserve">
+    <value>關閉此項將停用 AoE 輸出功能。啟用時，只有當達到設定目標數量且位於 AoE 技能攻擊範圍內才會使用。適用於三種職能中的所有 AoE 傷害功能。</value>
+  </data>
+  <data name="HelpText_BypassFATETargets" xml:space="preserve">
+    <value>脫戰時停用自動模式，除非你已同步到 FATE。</value>
+  </data>
+  <data name="HelpText_BypassQuestTargets" xml:space="preserve">
+    <value>脫戰時停用自動模式，除非你處於任務目標範圍內。</value>
+  </data>
+  <data name="HelpText_BypassSelfUse" xml:space="preserve">
+    <value>許多職業有可在脫戰時使用的技能，例如 {0} 或 {1}。啟用後可在非戰鬥狀態下使用這些技能。</value>
+  </data>
+  <data name="HelpText_DPSTargettingMode" xml:space="preserve">
+    <value>手動 - 所有選目標操作由你自行決定。
+最高最大血量 - 優先最大 HP 最高的敵人。
+最低最大血量 - 優先最大 HP 最低的敵人。
+最高目前血量 - 優先目前 HP 最高的敵人。
+最低目前血量 - 優先目前 HP 最低的敵人。
+坦克目標 - 優先與你隊伍中第一位坦克相同的目標。
+最近 - 優先離你最近的目標。
+最遠 - 優先離你最遠的目標。</value>
+  </data>
+  <data name="HelpText_EnforceBestAoETarget" xml:space="preserve">
+    <value>在其他所有選目標模式下，AoE 將按可命中目標數量最多來選目標。手動模式下，只有勾選此項才會這樣做。</value>
+  </data>
+  <data name="HelpText_QueueWindow" xml:space="preserve">
+    <value>該設定決定在 GCD 結束前多久預輸入下一個武器技能或魔法。網路延遲會影響實際施放動作；若你發現技能使用異常，請調整此項，例如因 MP 未及時更新導致連續施放兩次冰澈。</value>
+  </data>
+  <data name="Info_Header" xml:space="preserve">
+    <value>你可以在這裡配置自動循環的執行引數。
+帶有「自動模式」核取方塊的功能可配合自動循環使用。</value>
+  </data>
+  <data name="Input_AoETargetCount" xml:space="preserve">
+    <value>AoE 輸出功能所需目標數</value>
+  </data>
+  <data name="Input_AutoRotationDelay" xml:space="preserve">
+    <value>進入戰鬥後啟動自動循環的延遲（秒）</value>
+  </data>
+  <data name="Input_QueueWindow" xml:space="preserve">
+    <value>預輸入視窗（秒）</value>
+  </data>
+  <data name="Label_DPSTargetingMode" xml:space="preserve">
+    <value>選目標模式</value>
+  </data>
+  <data name="Label_DPSMaxTargetDistance" xml:space="preserve">
+    <value>最大目標距離</value>
+  </data>
+  <data name="HelpText_DPSMaxTargetDistance" xml:space="preserve">
+    <value>所有選目標模式（手動除外）搜尋目標的最大距離。取值僅限 1 到 30。</value>
+  </data>
+  <data name="Label_IgnoreRangeInBoss" xml:space="preserve">
+    <value>Boss 戰時忽略最大目標距離</value>
+  </data>
+  <data name="HelpText_IgnoreRangeInBoss" xml:space="preserve">
+    <value>僅在 Boss 戰中，任意距離的目標都可被視為可攻擊目標。</value>
+  </data>
+  <data name="Checkbox_FATEPriority" xml:space="preserve">
+    <value>優先危命任務目標</value>
+  </data>
+  <data name="Checkbox_QuestPriority" xml:space="preserve">
+    <value>優先任務目標</value>
+  </data>
+  <data name="Checkbox_PreferNonCombat" xml:space="preserve">
+    <value>優先未參戰目標</value>
+  </data>
+  <data name="Checkbox_OnlyAttackInCombat" xml:space="preserve">
+    <value>僅攻擊已在戰鬥中的目標</value>
+  </data>
+  <data name="Checkbox_UnTargetAndDisableForPenalty" xml:space="preserve">
+    <value>熱病機制時取消目標並停止動作</value>
+  </data>
+  <data name="Checkbox_DPSAlwaysHardTarget" xml:space="preserve">
+    <value>始終設定固定目標</value>
+  </data>
+  <data name="Label_IgnoredNPCs" xml:space="preserve">
+    <value>忽略的 NPC</value>
+  </data>
+  <data name="HelpText_UnTargetAndDisableForPenalty" xml:space="preserve">
+    <value>若檢測到玩家身上存在熱病（或類似機制，如加速炸彈）這類「行動會受懲罰」的效果，將取消目前目標並停用自動循環動作。</value>
+  </data>
+  <data name="HelpText_DPSAlwaysHardTarget" xml:space="preserve">
+    <value>自動循環並不依賴鎖定敵人也能執行，但啟用此設定後，每次執行攻擊時都會自動設定你的固定目標。</value>
+  </data>
+  <data name="HelpText_IgnoredNPCs" xml:space="preserve">
+    <value>這些 NPC 會被自動循環忽略。
+該 NPC 的所有例項都將被排除在自動選目標之外（手動模式仍可正常選擇）。
+要從列表移除 NPC，請選中後點擊下方「從忽略列表刪除」按鈕。
+要新增 NPC，請先選中目標並使用命令：/wrath ignore</value>
+  </data>
+  <data name="Button_DeleteFromIgnored" xml:space="preserve">
+    <value>從忽略列表刪除</value>
+  </data>
+  <data name="Header_HealingSettings" xml:space="preserve">
+    <value>治療設定</value>
+  </data>
+  <data name="Label_HealingTargetingMode" xml:space="preserve">
+    <value>治療選目標模式</value>
+  </data>
+  <data name="HelpText_HealerTargetingMode" xml:space="preserve">
+    <value>手動 - 僅對你手動選中的目標進行治療。若目標不滿足下方治療閾值條件，則會跳過治療並優先輸出（若輸出也已啟用）。
+最高目前血量 - 優先目前 HP% 最高的隊友。
+最低目前血量 - 優先目前 HP% 最低的隊友。</value>
+  </data>
+  <data name="Slider_SingleTargetHPP" xml:space="preserve">
+    <value>單體治療 HP% 閾值</value>
+  </data>
+  <data name="Slider_SingleTargetRegenHPP" xml:space="preserve">
+    <value>單體治療 HP% 閾值（目標有再生/吉星相位）</value>
+  </data>
+  <data name="HelpText_SingleTargetRegenHPP" xml:space="preserve">
+    <value>通常建議將該值設定得低於上面的閾值。</value>
+  </data>
+  <data name="Slider_SingleTargetExcogHPP" xml:space="preserve">
+    <value>單體治療 HP% 閾值（目標有深謀遠慮之策）</value>
+  </data>
+  <data name="HelpText_SingleTargetExcogHPP" xml:space="preserve">
+    <value>通常建議將該值設定得低於上面的閾值。</value>
+  </data>
+  <data name="Slider_AoETargetHPP" xml:space="preserve">
+    <value>群體治療 HP% 閾值</value>
+  </data>
+  <data name="Input_AoEHealTargetCount" xml:space="preserve">
+    <value>群體治療功能所需目標數</value>
+  </data>
+  <data name="HelpText_AoEHealTargetCount" xml:space="preserve">
+    <value>關閉此項將停用 群體治療功能。啟用時，只有當達到設定目標數量且位於 群體治療技能範圍內才會使用。</value>
+  </data>
+  <data name="Input_HealDelay" xml:space="preserve">
+    <value>滿足上述條件後開始治療的延遲（秒）</value>
+  </data>
+  <data name="HelpText_HealDelay" xml:space="preserve">
+    <value>不要設得太高！通常 1-2 秒就足夠接近自然反應。</value>
+  </data>
+  <data name="Checkbox_AutoRez" xml:space="preserve">
+    <value>自動復活</value>
+  </data>
+  <data name="HelpText_AutoRez" xml:space="preserve">
+    <value>會嘗試復活已死亡的隊友。
+適用於 {0}、{1}、{2}、{3}、{4} 以及 {5} {6} {7}</value>
+  </data>
+  <data name="Checkbox_AutoRezOutOfParty" xml:space="preserve">
+    <value>應用於隊外成員</value>
+  </data>
+  <data name="Checkbox_AutoRezRequireSwift" xml:space="preserve">
+    <value>需要 {0}/{1}</value>
+  </data>
+  <data name="HelpText_AutoRezRequireSwift" xml:space="preserve">
+    <value>需要 {0} 或 {1} 的 {2} 可用才會復活隊友，以避免讀條硬唱。</value>
+  </data>
+  <data name="Checkbox_AutoRezDPSJobs" xml:space="preserve">
+    <value>應用於 {0} 與 {1}</value>
+  </data>
+  <data name="HelpText_AutoRezDPSJobs" xml:space="preserve">
+    <value>當你使用 {0} 或 {1} 時，也會嘗試復活死亡隊友。{2} 僅會在 {3} 或 {4} 生效時進行復活。</value>
+  </data>
+  <data name="Checkbox_AutoRezDPSJobsHealersOnly" xml:space="preserve">
+    <value>僅復活治療與可復活職業</value>
+  </data>
+  <data name="HelpText_AutoRezDPSJobsHealersOnly" xml:space="preserve">
+    <value>當你使用 {0} 或 {1} 時，僅會嘗試復活治療職業與可復活職業。</value>
+  </data>
+  <data name="Checkbox_AutoCleanse" xml:space="preserve">
+    <value>自動{0}</value>
+  </data>
+  <data name="HelpText_AutoCleanse" xml:space="preserve">
+    <value>會對可驅散減益使用 {0}（治療優先）。</value>
+  </data>
+  <data name="Checkbox_ManageKardia" xml:space="preserve">
+    <value>[{0}] 自動管理 {1}</value>
+  </data>
+  <data name="HelpText_ManageKardia" xml:space="preserve">
+    <value>將 {0} 切換到目前被敵人選中的隊友；若有多人被選中，則優先坦克。</value>
+  </data>
+  <data name="Checkbox_KardiaTanksOnly" xml:space="preserve">
+    <value>將 {0} 切換限制為僅坦克</value>
+  </data>
+  <data name="Checkbox_PreEmptiveHoT" xml:space="preserve">
+    <value>[{0}/{1}/{2}/{3}] 對焦點目標預先施加持續治療/護盾</value>
+  </data>
+  <data name="HelpText_PreEmptiveHoT" xml:space="preserve">
+    <value>脫戰時，若你的焦點目標與敵人距離不超過 30y，則對其施放 {0}/{1}/{2}/{3}。（會繞過「僅在戰鬥中」設定）</value>
+  </data>
+  <data name="Checkbox_IncludeNPCs" xml:space="preserve">
+    <value>治療友方 NPC</value>
+  </data>
+  <data name="HelpText_IncludeNPCs" xml:space="preserve">
+    <value>適用於需要治療 NPC 但這些 NPC 不會直接加入隊伍的治療職業任務。</value>
+  </data>
+  <data name="Checkbox_HealerAlwaysHardTarget" xml:space="preserve">
+    <value>始終設定固定目標###HealerHardTarget</value>
+  </data>
+  <data name="HelpText_HealerAlwaysHardTarget" xml:space="preserve">
+    <value>自動循環並不依賴鎖定隊友也能執行，但啟用此設定後，每次執行治療時都會自動設定你的固定目標。</value>
+  </data>
+  <data name="Label_Advanced" xml:space="preserve">
+    <value>高階</value>
+  </data>
+  <data name="Input_ThrottleDelay" xml:space="preserve">
+    <value>節流延遲（毫秒）</value>
+  </data>
+  <data name="HelpText_ThrottleDelay" xml:space="preserve">
+    <value>出於效能考慮，自動循環內建了節流器，僅每隔一定毫秒執行一次。若你遇到幀率問題，可嘗試提高該值。注意設定過高可能會引入技能卡頓，請自行除錯到合適數值。</value>
+  </data>
+  <data name="Checkbox_Orbwalker" xml:space="preserve">
+    <value>啟用 Orbwalker 整合</value>
+  </data>
+  <data name="HelpText_Orbwalker" xml:space="preserve">
+    <value>啟用後，自動循環可在移動中使用讀條技能，因為 Orbwalker 會在讀條期間鎖定移動。若尚未啟用，你可能還需要在 Orbwalker 中開啟「Buffer Initial Cast」設定。需已安裝並啟用 Orbwalker 插件。</value>
+  </data>
+  <data name="Checkbox_TreasureHuntPriority" xml:space="preserve">
+    <value>優先尋寶擊殺順序</value>
+  </data>
+  <data name="HelpText_TreasureHuntPriority" xml:space="preserve">
+    <value>當敵人帶有編號名牌標記（1–5）時，自動輪替只會攻擊剩餘編號最小的敵人，直到其死亡。用於藏寶圖的小怪；在任何出現這些標記的地方也適用。</value>
+  </data>
+  <data name="Checkbox_HandleRaidwides" xml:space="preserve">
+    <value>處理偵測到的全場攻擊</value>
+  </data>
+  <data name="HelpText_HandleRaidwides" xml:space="preserve">
+    <value>將嘗試在偵測到的全場攻擊或群體傷害之前使用技能，以減傷或補滿隊員血量。最多 3 個技能（不含用於準備的 {0}）</value>
+  </data>
+  <data name="Checkbox_HandleTankbusters" xml:space="preserve">
+    <value>處理偵測到的死刑</value>
+  </data>
+  <data name="HelpText_HandleTankbusters" xml:space="preserve">
+    <value>將嘗試在偵測到的死刑之前使用技能，以減輕被指定隊員所受的傷害。最多 1 個技能（不含用於準備的 {0}）</value>
+  </data>
+  <data name="Include_Shields" xml:space="preserve">
+    <value>包含護盾</value>
+  </data>
+  <data name="Include_Shields_Helptext" xml:space="preserve">
+    <value>所有 HP 檢查都包含護盾百分比。</value>
+  </data>
+  <data name="PauseNoTarget" xml:space="preserve">
+    <value>在未選取目標時暫停連擊中的技能</value>
+  </data>
+  <data name="PauseNoTargetHelp" xml:space="preserve">
+    <value>若依所選的目標選擇模式沒有選取目標，則暫停所有來自連擊的技能。適合在沒有目標時封鎖對自身使用的技能。</value>
+  </data>
+  <data name="AutomaticActivationHeader" xml:space="preserve">
+    <value>自動啟動設定</value>
+  </data>
+  <data name="CombatSettingHeader" xml:space="preserve">
+    <value>戰鬥設定</value>
+  </data>
+  <data name="OnlyAoEManualTargetSet" xml:space="preserve">
+    <value>僅在設定手動目標時使用多目標</value>
+  </data>
+  <data name="OnlyAoEManualTargetSetHelp" xml:space="preserve">
+    <value>仍會對最佳目標使用多目標技能，但須先設定好硬目標（之後可能會切換為最佳目標）。</value>
+  </data>
 </root>

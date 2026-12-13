@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="FirstPositional0" xml:space="preserve">
+    <value>第一個身位: {0}。</value>
+  </data>
+  <data name="FlankFirst" xml:space="preserve">
+    <value>側面優先</value>
+  </data>
+  <data name="On0" xml:space="preserve">
+    <value>{0}</value>
+  </data>
+  <data name="OnlyUse0WhileUGot1" xml:space="preserve">
+    <value>僅在持有 {1} 時使用 {0}</value>
+  </data>
+  <data name="RearFirst" xml:space="preserve">
+    <value>背面優先</value>
+  </data>
+  <data name="SecondsBeforeRefreshing0" xml:space="preserve">
+    <value>重新整理 {0} 前的剩餘秒數。推薦值為6。</value>
+  </data>
+  <data name="WillHoldTNforGluttony" xml:space="preserve">
+    <value>即使無法滿足 {2}/{3} 的位置要求，也會保留 {0} 的最後一次充能，以便與 {1} 配合使用。  
+如果以上滑塊設定為 1，則不會將剩餘充能用於 {1}，而是保留用於手動使用。</value>
+  </data>
+</root>

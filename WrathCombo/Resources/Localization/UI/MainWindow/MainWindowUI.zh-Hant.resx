@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Tooltip_ConflictingPlugins" xml:space="preserve">
+    <value>已知以下插件會與 {0} 衝突：
+
+{1}
+
+建議停用這些插件，或停用其循環相關
+元件，以避免出現意外行為和錯誤。</value>
+  </data>
+  <data name="Tooltip_ConflictingPluginSettings" xml:space="preserve">
+    <value>你已啟用的以下插件設定已知會與
+{0} 的設定衝突：
+{1}
+
+建議停用這些插件，或
+在插件中移除衝突設定，
+以避免出現意外行為和錯誤。</value>
+  </data>
+  <data name="Tooltip_ConflictingWrathSettings" xml:space="preserve">
+    <value>已知以下 Wrath 設定會與 {0} 的設定衝突：
+{1}
+
+建議停用這些設定，以避免出現意外行為和錯誤。</value>
+  </data>
+  <data name="Tooltip_Conflicts_Reason" xml:space="preserve">
+    <value>- 設定：{0}
+    問題：{1}</value>
+  </data>
+  <data name="Tooltip_DalamudConfigConflicts" xml:space="preserve">
+    <value>你的 Dalamud 配置中存在衝突：
+</value>
+  </data>
+  <data name="Tooltip_GameConflicts" xml:space="preserve">
+    <value>已知以下游戲設定會與 {0} 的設定衝突：
+{1}
+
+建議修改這些設定，以避免出現意外行為和錯誤。</value>
+  </data>
+  <data name="Tooltip_TargettingConflicts" xml:space="preserve">
+    <value>你在以下插件中的配置會與
+{0} 已啟用的技能重定向衝突：
+{1}
+
+建議停用這些插件，或
+在其設定中移除衝突技能，或
+在 {0} 中停用該技能的重定向，
+以避免出現意外行為和錯誤。</value>
+  </data>
+  <data name="Tooltip_TargettingConflicts_Action" xml:space="preserve">
+    <value>        - {0}</value>
+  </data>
+  <data name="Tooltip_TargettingConflicts_Plugin" xml:space="preserve">
+    <value>- {0} {1}
+    該處與 {2} 同時重定向的技能：
+{3}</value>
+  </data>
+  <data name="Warning_UnknownConflictType" xml:space="preserve">
+    <value>未知衝突型別：</value>
+  </data>
+  <data name="Wrath_Combo" xml:space="preserve">
+    <value>Wrath Combo</value>
+  </data>
+  <data name="Button_CollapseSidebar" xml:space="preserve">
+    <value>收起側邊欄</value>
+  </data>
+  <data name="Button_ExpandSidebar" xml:space="preserve">
+    <value>展開側邊欄</value>
+  </data>
+  <data name="Button_PvEFeatures" xml:space="preserve">
+    <value>PvE 功能</value>
+  </data>
+  <data name="Button_PvPFeatures" xml:space="preserve">
+    <value>PvP 功能</value>
+  </data>
+  <data name="Button_AutoRotation" xml:space="preserve">
+    <value>自動循環</value>
+  </data>
+  <data name="Button_Settings" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="Button_About" xml:space="preserve">
+    <value>關於</value>
+  </data>
+</root>

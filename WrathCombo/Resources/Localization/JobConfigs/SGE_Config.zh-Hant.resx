@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="KerecholeTraitCheck" xml:space="preserve">
+    <value>檢查 {0} 特性（持續恢復）</value>
+  </data>
+  <data name="KerecholeTraitCheckDesc" xml:space="preserve">
+    <value>啟用此選項將在未習得持續恢復特性時阻止使用 {0}。</value>
+  </data>
+  <data name="AnyPanhaimaCheck" xml:space="preserve">
+    <value>任意 {0} 檢查</value>
+  </data>
+  <data name="AnyPanhaimaCheckDesc" xml:space="preserve">
+    <value>啟用後不會覆蓋已有的 {0}。</value>
+  </data>
+  <data name="SGE_Mit_ST_Haima_Help" xml:space="preserve">
+    <value>為增加減傷效果，將新增 {0}。</value>
+  </data>
+  <data name="SGE_Mit_ST_Taurochole_Help" xml:space="preserve">
+    <value>將新增 {0} 來補滿目標的生命值並附加傷害減免。</value>
+  </data>
+  <data name="SGE_Mit_AoE_PrognosisOption_Name" xml:space="preserve">
+    <value>護盾判定：需要獲得{0}護盾的隊員百分比。0 = 不使用，100 = 全員需要護盾</value>
+  </data>
+  <data name="SGE_Mit_AoE_Philosophia_Help" xml:space="preserve">
+    <value>為了治療量提升，在 {1} 前新增 {0}</value>
+  </data>
+  <data name="SGE_Mit_AoE_Kerachole_Help" xml:space="preserve">
+    <value>在開始時新增 {0}</value>
+  </data>
+  <data name="SGE_Mit_AoE_Panhaima_Help" xml:space="preserve">
+    <value>在末尾新增 {0}</value>
+  </data>
+</root>

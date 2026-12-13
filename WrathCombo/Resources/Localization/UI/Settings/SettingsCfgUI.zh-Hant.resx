@@ -1,0 +1,665 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="ActionChanging_defaultValue" xml:space="preserve">
+    <value>開</value>
+  </data>
+  <data name="ActionChanging_helpMark" xml:space="preserve">
+    <value>控制熱鍵欄上的技能是否會被插件連擊替換。
+若停用，你手動按下的技能將不再受任何 Wrath 設定影響。
+
+無論此設定如何，自動循環都可正常工作。</value>
+  </data>
+  <data name="ActionChanging_Name" xml:space="preserve">
+    <value>技能替換</value>
+  </data>
+  <data name="ActionChanging_recommendedValue" xml:space="preserve">
+    <value>開（這基本等同於關閉 Wrath 的大部分功能）</value>
+  </data>
+  <data name="ActionChanging_warningMark" xml:space="preserve">
+    <value>Wrath 的設計在很大程度上以技能替換為前提。
+若停用，僅自動循環可用。
+停用後也可能導致意外行為，例如重定向相關問題。</value>
+  </data>
+  <data name="AddOutOfPartyNPCsToRetargeting_defaultValue" xml:space="preserve">
+    <value>關</value>
+  </data>
+  <data name="AddOutOfPartyNPCsToRetargeting_helpMark" xml:space="preserve">
+    <value>將不在你隊伍中的 NPC 也加入治療技能的重定向邏輯。
+
+適合希望治療隊外 NPC（如任務 NPC）的治療職業玩家。
+這些 NPC 通常無法與基於職能的自定義治療佇列條目良好配合
+（即使 NPC 看起來像坦克，也不一定會被歸類為坦克）</value>
+  </data>
+  <data name="AddOutOfPartyNPCsToRetargeting_Name" xml:space="preserve">
+    <value>將隊外 NPC 加入重定向</value>
+  </data>
+  <data name="AddOutOfPartyNPCsToRetargeting_recommendedValue" xml:space="preserve">
+    <value>開（若你使用任何重定向功能）</value>
+  </data>
+  <data name="BlockSpellOnMove_defaultValue" xml:space="preserve">
+    <value>關</value>
+  </data>
+  <data name="BlockSpellOnMove_helpMark" xml:space="preserve">
+    <value>移動時將通過輸出「狂怒劍」完全阻止技能動作。
+這會覆蓋許多職業已有的連擊內移動選項。</value>
+  </data>
+  <data name="BlockSpellOnMove_Name" xml:space="preserve">
+    <value>移動時阻止讀條技能</value>
+  </data>
+  <data name="BlockSpellOnMove_recommendedValue" xml:space="preserve">
+    <value>關（多數職業用自身功能處理得更好）</value>
+  </data>
+  <data name="CustomHealStack_defaultValue" xml:space="preserve">
+    <value>焦點目標 &gt; 固定目標 &gt; 自身</value>
+  </data>
+  <data name="CustomHealStack_helpMark" xml:space="preserve">
+    <value>若條目少於 4 項，且全部檢查均無結果，將回退到自身。
+
+這些目標僅在其為友方且距離 25y 內時才會視為有效。
+
+例如應用到康復類技能時，會先檢查目標是否存在可驅散減益等條件。
+因此無需額外新增「任意可驅散隊友」等條目。</value>
+  </data>
+  <data name="CustomHealStack_Name" xml:space="preserve">
+    <value>自定義治療佇列</value>
+  </data>
+  <data name="CustomHealStack_recommendedValue" xml:space="preserve">
+    <value>按偏好</value>
+  </data>
+  <data name="EnabledOutputLog_defaultValue" xml:space="preserve">
+    <value>關</value>
+  </data>
+  <data name="EnabledOutputLog_helpMark" xml:space="preserve">
+    <value>每次使用 Wrath 提供的技能時，都會在聊天框輸出日誌。</value>
+  </data>
+  <data name="EnabledOutputLog_Name" xml:space="preserve">
+    <value>輸出日誌到聊天</value>
+  </data>
+  <data name="EnabledOutputLog_recommendedValue" xml:space="preserve">
+    <value>開（若你在反饋問題）</value>
+  </data>
+  <data name="HideChildren_defaultValue" xml:space="preserve">
+    <value>關</value>
+  </data>
+  <data name="HideChildren_helpMark" xml:space="preserve">
+    <value>隱藏已停用連擊下方的功能與選項。</value>
+  </data>
+  <data name="HideChildren_Name" xml:space="preserve">
+    <value>隱藏子連擊選項</value>
+  </data>
+  <data name="HideChildren_recommendedValue" xml:space="preserve">
+    <value>按偏好</value>
+  </data>
+  <data name="HideConflictedCombos_defaultValue" xml:space="preserve">
+    <value>關</value>
+  </data>
+  <data name="HideConflictedCombos_helpMark" xml:space="preserve">
+    <value>隱藏與已啟用連擊衝突的連擊。</value>
+  </data>
+  <data name="HideConflictedCombos_Name" xml:space="preserve">
+    <value>隱藏衝突連擊</value>
+  </data>
+  <data name="HideConflictedCombos_recommendedValue" xml:space="preserve">
+    <value>按偏好</value>
+  </data>
+  <data name="HideMessageOfTheDay_defaultValue" xml:space="preserve">
+    <value>關</value>
+  </data>
+  <data name="HideMessageOfTheDay_helpMark" xml:space="preserve">
+    <value>阻止每日訊息在登入時顯示到聊天框。</value>
+  </data>
+  <data name="HideMessageOfTheDay_Name" xml:space="preserve">
+    <value>隱藏每日訊息</value>
+  </data>
+  <data name="HideMessageOfTheDay_recommendedValue" xml:space="preserve">
+    <value>按偏好</value>
+  </data>
+  <data name="InterruptDelay_defaultValue" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="InterruptDelay_helpMark" xml:space="preserve">
+    <value>控制在敵方讀條達到總施法時長百分之多少後再進行打斷。
+適用於所有職業連擊中的打斷行為（包括用於打斷的眩暈）。</value>
+  </data>
+  <data name="InterruptDelay_Name" xml:space="preserve">
+    <value>打斷延遲</value>
+  </data>
+  <data name="InterruptDelay_recommendedValue" xml:space="preserve">
+    <value>低於 40（高於此值會開始頻繁錯過短讀條打斷）</value>
+  </data>
+  <data name="InterruptDelay_unitLabel" xml:space="preserve">
+    <value>% 施法進度</value>
+  </data>
+  <data name="MaximumWeavesPerWindow_defaultValue" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="MaximumWeavesPerWindow_helpMark" xml:space="preserve">
+    <value>控制兩個 GCD 間允許插入多少個 oGCD。
+遊戲的「預設」是雙插，但在足夠低延遲下三插也完全可行；若你存在任何形式的延遲問題，單插反而可能更適合。
+三插已按儘量避免壓 GCD 的方式處理，因此即便你延遲很好也不會經常觸發；這是合理可用的行為，如你希望可安全啟用。</value>
+  </data>
+  <data name="MaximumWeavesPerWindow_Name" xml:space="preserve">
+    <value>最大插技數量</value>
+  </data>
+  <data name="MaximumWeavesPerWindow_recommendedValue" xml:space="preserve">
+    <value>46056</value>
+  </data>
+  <data name="MaximumWeavesPerWindow_unitLabel" xml:space="preserve">
+    <value>oGCD 數量</value>
+  </data>
+  <data name="MeleeOffset_defaultValue" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="MeleeOffset_helpMark" xml:space="preserve">
+    <value>控制「近戰範圍內」的判定。
+主要用於不希望 Boss 稍微走出範圍就切換遠端攻擊的情況。
+例如設為 -0.5 表示你需再靠近目標 0.5 米才算近戰；
+設為 2 則允許你離目標遠 2 米仍視為近戰
+（近戰技能依然打不到，但會給你提前預警，而非突然改用更差動作）。</value>
+  </data>
+  <data name="MeleeOffset_Name" xml:space="preserve">
+    <value>近戰距離偏移</value>
+  </data>
+  <data name="MeleeOffset_recommendedValue" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="MeleeOffset_unitLabel" xml:space="preserve">
+    <value>米</value>
+  </data>
+  <data name="MovementLeeway_defaultValue" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="MovementLeeway_helpMark" xml:space="preserve">
+    <value>控制 Wrath 識別你為「正在移動」前所需的延遲時間。
+這可減少小幅位移對循環的影響，尤其適合法系職業。</value>
+  </data>
+  <data name="MovementLeeway_Name" xml:space="preserve">
+    <value>移動檢測延遲</value>
+  </data>
+  <data name="MovementLeeway_recommendedValue" xml:space="preserve">
+    <value>0.0-1.0（超過該範圍可能會破壞職業內的移動選項）</value>
+  </data>
+  <data name="MovementLeeway_unitLabel" xml:space="preserve">
+    <value>秒</value>
+  </data>
+  <data name="OpenerTimeout_defaultValue" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="OpenerTimeout_helpMark" xml:space="preserve">
+    <value>控制起手中允許多久沒有動作；超過則判定起手失敗並恢復常規循環。
+對部分法系可能需要提高，尤其當起手第一招是長讀條時。</value>
+  </data>
+  <data name="OpenerTimeout_Name" xml:space="preserve">
+    <value>起手失敗超時</value>
+  </data>
+  <data name="OpenerTimeout_recommendedValue" xml:space="preserve">
+    <value>4.0-7.0（過高會嚴重影響起手）</value>
+  </data>
+  <data name="OpenerTimeout_unitLabel" xml:space="preserve">
+    <value>秒</value>
+  </data>
+  <data name="OpenToCurrentJobOnSwitch_defaultValue" xml:space="preserve">
+    <value>關</value>
+  </data>
+  <data name="OpenToCurrentJobOnSwitch_helpMark" xml:space="preserve">
+    <value>切換職業時，自動將 PvE 功能頁切換到你目前職業。</value>
+  </data>
+  <data name="OpenToCurrentJobOnSwitch_Name" xml:space="preserve">
+    <value>切換職業時開啟 PvE 功能頁到目前職業</value>
+  </data>
+  <data name="OpenToCurrentJobOnSwitch_recommendedValue" xml:space="preserve">
+    <value>按偏好</value>
+  </data>
+  <data name="OpenToCurrentJob_defaultValue" xml:space="preserve">
+    <value>關</value>
+  </data>
+  <data name="OpenToCurrentJob_helpMark" xml:space="preserve">
+    <value>開啟 PvE 功能頁時，自動定位到你目前職業。</value>
+  </data>
+  <data name="OpenToCurrentJob_Name" xml:space="preserve">
+    <value>開啟時將 PvE 功能頁定位到目前職業</value>
+  </data>
+  <data name="OpenToCurrentJob_recommendedValue" xml:space="preserve">
+    <value>按偏好</value>
+  </data>
+  <data name="OpenToPvE_defaultValue" xml:space="preserve">
+    <value>關</value>
+  </data>
+  <data name="OpenToPvE_helpMark" xml:space="preserve">
+    <value>使用 `/wrath` 開啟 Wrath 時，將進入 PvE 功能頁，而不是你上次停留頁籤。
+等同於始終使用 `/wrath pve` 命令開啟 Wrath。</value>
+  </data>
+  <data name="OpenToPvE_Name" xml:space="preserve">
+    <value>開啟 Wrath 時進入 PvE 功能頁</value>
+  </data>
+  <data name="OpenToPvE_recommendedValue" xml:space="preserve">
+    <value>按偏好</value>
+  </data>
+  <data name="OpenToPvP_defaultValue" xml:space="preserve">
+    <value>關</value>
+  </data>
+  <data name="OpenToPvP_helpMark" xml:space="preserve">
+    <value>與上方類似：在 PvP 區域中使用 `/wrath` 開啟 Wrath 時，將進入 PvP 功能頁，而非上次停留頁籤。
+類似於使用 `/wrath pvp` 命令開啟 Wrath。</value>
+  </data>
+  <data name="OpenToPvP_Name" xml:space="preserve">
+    <value>在 PvP 區域開啟 Wrath 時進入 PvP 功能頁</value>
+  </data>
+  <data name="OpenToPvP_recommendedValue" xml:space="preserve">
+    <value>按偏好</value>
+  </data>
+  <data name="OutputOpenerLogs_defaultValue" xml:space="preserve">
+    <value>關</value>
+  </data>
+  <data name="OutputOpenerLogs_helpMark" xml:space="preserve">
+    <value>在聊天框輸出你目前職業起手狀態。
+例如：就緒、失敗或完成。</value>
+  </data>
+  <data name="OutputOpenerLogs_Name" xml:space="preserve">
+    <value>在聊天輸出起手狀態</value>
+  </data>
+  <data name="OutputOpenerLogs_recommendedValue" xml:space="preserve">
+    <value>開（若你在排查起手問題）</value>
+  </data>
+  <data name="OverwriteQueue_defaultValue" xml:space="preserve">
+    <value>關</value>
+  </data>
+  <data name="OverwriteQueue_helpMark" xml:space="preserve">
+    <value>允許你用另一個技能覆蓋目前已排隊技能。</value>
+  </data>
+  <data name="OverwriteQueue_Name" xml:space="preserve">
+    <value>覆蓋佇列</value>
+  </data>
+  <data name="OverwriteQueue_recommendedValue" xml:space="preserve">
+    <value>開</value>
+  </data>
+  <data name="QueueAdjustThreshold_defaultValue" xml:space="preserve">
+    <value>1.5</value>
+  </data>
+  <data name="QueueAdjustThreshold_helpMark" xml:space="preserve">
+    <value>當 GCD 剩餘時間小於等於該值時允許排隊。</value>
+  </data>
+  <data name="QueueAdjustThreshold_Name" xml:space="preserve">
+    <value>允許排隊於</value>
+  </data>
+  <data name="QueueAdjustThreshold_recommendedValue" xml:space="preserve">
+    <value>1.5-2.5</value>
+  </data>
+  <data name="QueueAdjustThreshold_unitLabel" xml:space="preserve">
+    <value>秒</value>
+  </data>
+  <data name="QueueAdjustThreshold_warningMark" xml:space="preserve">
+    <value>設定過低或為 0 會讓手動排隊變得非常困難。</value>
+  </data>
+  <data name="QueueAdjust_defaultValue" xml:space="preserve">
+    <value>關</value>
+  </data>
+  <data name="QueueAdjust_helpMark" xml:space="preserve">
+    <value>允許你在整個 GCD 期間自定義排隊視窗，而非僅最後 0.3-0.5 秒。若你不連按按鍵或使用自動循環，並希望手動干預時，這很有用。</value>
+  </data>
+  <data name="QueueAdjust_Name" xml:space="preserve">
+    <value>自定義手動排隊視窗</value>
+  </data>
+  <data name="QueueAdjust_recommendedValue" xml:space="preserve">
+    <value>開</value>
+  </data>
+  <data name="RaiseStack_defaultValue" xml:space="preserve">
+    <value>任意治療 &gt; 任意坦克 &gt; 任意可復活職業 &gt; 任意死亡隊友</value>
+  </data>
+  <data name="RaiseStack_extraText" xml:space="preserve">
+    <value>（所有目標都會檢查是否可復活）</value>
+  </data>
+  <data name="RaiseStack_helpMark" xml:space="preserve">
+    <value>若啟用了任一復活功能的重定向，
+這是 Wrath 嘗試選擇復活目標的順序。
+
+復活功能可在 PvE&gt;通用 中找到，
+也可在擁有復活技能的各法系職業下找到。
+
+若條目少於 5 項且全部檢查無結果，將回退到：
+若你的固定目標已死亡則選固定目標，否則選 &lt;任意死亡隊友&gt;。
+
+這些目標僅在其為友方、已死亡且位於 30y 內時才會視為有效。</value>
+  </data>
+  <data name="RaiseStack_Name" xml:space="preserve">
+    <value>自定義復活佇列</value>
+  </data>
+  <data name="RaiseStack_recommendedValue" xml:space="preserve">
+    <value>按偏好</value>
+  </data>
+  <data name="RetargetHealingActionsToStack_defaultValue" xml:space="preserve">
+    <value>關</value>
+  </data>
+  <data name="RetargetHealingActionsToStack_helpMark" xml:space="preserve">
+    <value>將如下所示，把所有單體治療技能重定向到治療佇列，
+行為類似 Redirect 或 Reaction。
+這可確保用於檢查治療技能 HP% 閾值邏輯的目標，與最終實際受治療目標一致。</value>
+  </data>
+  <data name="RetargetHealingActionsToStack_Name" xml:space="preserve">
+    <value>重定向（單體）治療技能</value>
+  </data>
+  <data name="RetargetHealingActionsToStack_recommendedValue" xml:space="preserve">
+    <value>開（若你有任何自定義治療佇列）</value>
+  </data>
+  <data name="ShortDTRText_defaultValue" xml:space="preserve">
+    <value>關</value>
+  </data>
+  <data name="ShortDTRText_helpMark" xml:space="preserve">
+    <value>隱藏已啟用自動模式連擊數量。
+預設情況下，伺服器資訊欄會顯示：
+- 自動循環是否開啟
+- （若已開啟）已啟用自動模式連擊數量
+- （若適用）是否有其他插件在控制自動循環狀態。</value>
+  </data>
+  <data name="ShortDTRText_Name" xml:space="preserve">
+    <value>縮短伺服器資訊欄文本</value>
+  </data>
+  <data name="ShortDTRText_recommendedValue" xml:space="preserve">
+    <value>按偏好</value>
+  </data>
+  <data name="ShowBorderAroundOptionsWithChildren_defaultValue" xml:space="preserve">
+    <value>開</value>
+  </data>
+  <data name="ShowBorderAroundOptionsWithChildren_helpMark" xml:space="preserve">
+    <value>為擁有子功能/子選項的連擊與功能繪製邊框。</value>
+  </data>
+  <data name="ShowBorderAroundOptionsWithChildren_Name" xml:space="preserve">
+    <value>為含子選項的連擊與功能顯示邊框</value>
+  </data>
+  <data name="ShowBorderAroundOptionsWithChildren_recommendedValue" xml:space="preserve">
+    <value>按偏好</value>
+  </data>
+  <data name="ShowOpenerDtr_defaultValue" xml:space="preserve">
+    <value>關</value>
+  </data>
+  <data name="ShowOpenerDtr_helpMark" xml:space="preserve">
+    <value>在啟用且適用時，顯示目前起手狀態。</value>
+  </data>
+  <data name="ShowOpenerDtr_Name" xml:space="preserve">
+    <value>在伺服器資訊欄顯示起手狀態</value>
+  </data>
+  <data name="ShowOpenerDtr_recommendedValue" xml:space="preserve">
+    <value>按偏好</value>
+  </data>
+  <data name="ShowTargetHighlight_defaultValue" xml:space="preserve">
+    <value>關</value>
+  </data>
+  <data name="ShowTargetHighlight_extraText" xml:space="preserve">
+    <value>（目前僅 AST 與 DNC 使用）</value>
+  </data>
+  <data name="ShowTargetHighlight_helpMark" xml:space="preserve">
+    <value>當特定功能選中隊友時，在原版隊伍列表中為其繪製高亮框。</value>
+  </data>
+  <data name="ShowTargetHighlight_Name" xml:space="preserve">
+    <value>顯示目標高亮</value>
+  </data>
+  <data name="ShowTargetHighlight_recommendedValue" xml:space="preserve">
+    <value>按偏好</value>
+  </data>
+  <data name="SuppressAutorotCommand_defaultValue" xml:space="preserve">
+    <value>關</value>
+  </data>
+  <data name="SuppressAutorotCommand_helpMark" xml:space="preserve">
+    <value>隱藏 /wrath auto 命令的聊天反饋</value>
+  </data>
+  <data name="SuppressAutorotCommand_Name" xml:space="preserve">
+    <value>隱藏自動循環命令反饋</value>
+  </data>
+  <data name="SuppressAutorotCommand_recommendedValue" xml:space="preserve">
+    <value>按偏好</value>
+  </data>
+  <data name="SuppressSetCommands_defaultValue" xml:space="preserve">
+    <value>關</value>
+  </data>
+  <data name="SuppressSetCommands_helpMark" xml:space="preserve">
+    <value>隱藏 /wrath set 與 /wrath unset 命令的聊天反饋。
+（若命令被 IPC 覆蓋或執行失敗，仍會顯示反饋）</value>
+  </data>
+  <data name="SuppressSetCommands_Name" xml:space="preserve">
+    <value>隱藏 Set/Unset 命令反饋</value>
+  </data>
+  <data name="SuppressSetCommands_recommendedValue" xml:space="preserve">
+    <value>按偏好</value>
+  </data>
+  <data name="TargetHighlightColor_defaultValue" xml:space="preserve">
+    <value>#808080FF</value>
+  </data>
+  <data name="TargetHighlightColor_helpMark" xml:space="preserve">
+    <value>控制隊友高亮框的顏色。</value>
+  </data>
+  <data name="TargetHighlightColor_Name" xml:space="preserve">
+    <value>目標高亮顏色</value>
+  </data>
+  <data name="TargetHighlightColor_recommendedValue" xml:space="preserve">
+    <value>按偏好</value>
+  </data>
+  <data name="Throttle_defaultValue" xml:space="preserve">
+    <value>50</value>
+  </data>
+  <data name="Throttle_helpMark" xml:space="preserve">
+    <value>限制連擊更新熱鍵欄技能的頻率。
+50ms 時幾乎不限制，通常能保持動作即時更新。
+
+若你希望獲得一些（相對較小的）FPS 提升，可提高該值以降低連擊執行頻率。
+這會降低連擊響應速度，甚至導致壓 GCD。
+在高數值下可能會把 GCD 壓慢數秒，甚至徹底破壞循環。</value>
+  </data>
+  <data name="Throttle_Name" xml:space="preserve">
+    <value>動作更新器節流</value>
+  </data>
+  <data name="Throttle_recommendedValue" xml:space="preserve">
+    <value>20-200</value>
+  </data>
+  <data name="Throttle_unitLabel" xml:space="preserve">
+    <value>毫秒</value>
+  </data>
+  <data name="UIShowPresetIDs_defaultValue" xml:space="preserve">
+    <value>開</value>
+  </data>
+  <data name="UIShowPresetIDs_helpMark" xml:space="preserve">
+    <value>在每個連擊與功能名稱旁顯示預設 ID 編號。
+這些 ID 可用於 `/wrath toggle &lt;ID&gt;` 等命令。
+7.3 之前這裡顯示的是更短的編號，但無法用於命令。</value>
+  </data>
+  <data name="UIShowPresetIDs_Name" xml:space="preserve">
+    <value>在連擊名稱旁顯示預設 ID</value>
+  </data>
+  <data name="UIShowPresetIDs_recommendedValue" xml:space="preserve">
+    <value>開</value>
+  </data>
+  <data name="UIShowSearchBar_defaultValue" xml:space="preserve">
+    <value>開</value>
+  </data>
+  <data name="UIShowSearchBar_helpMark" xml:space="preserve">
+    <value>控制設定頁、PvE 職業頁與 PvP 職業頁中是否顯示搜尋欄。</value>
+  </data>
+  <data name="UIShowSearchBar_Name" xml:space="preserve">
+    <value>顯示搜尋欄</value>
+  </data>
+  <data name="UIShowSearchBar_recommendedValue" xml:space="preserve">
+    <value>開</value>
+  </data>
+  <data name="UseCustomHealStack_defaultValue" xml:space="preserve">
+    <value>關</value>
+  </data>
+  <data name="UseCustomHealStack_helpMark" xml:space="preserve">
+    <value>若你希望自行定義治療目標優先順序佇列，而非使用預設佇列，請啟用此項。
+
+若你未啟用上方「重定向治療技能」選項，建議啟用以對齊 Redirect/Reaction 配置；否則按個人偏好即可。</value>
+  </data>
+  <data name="UseCustomHealStack_Name" xml:space="preserve">
+    <value>改用自定義治療佇列</value>
+  </data>
+  <data name="UseCustomHealStack_recommendedValue" xml:space="preserve">
+    <value>按偏好</value>
+  </data>
+  <data name="UseFieldMouseoverOverridesInDefaultHealStack_defaultValue" xml:space="preserve">
+    <value>關</value>
+  </data>
+  <data name="UseFieldMouseoverOverridesInDefaultHealStack_helpMark" xml:space="preserve">
+    <value>將場景滑鼠懸停目標加入預設治療佇列頂部；當你懸停任意隊伍成員 UI 時，會覆蓋其餘佇列。
+
+若你使用鍵鼠並啟用了「重定向治療技能」（或在 Redirect/Reaction 中配置了 UI 滑鼠懸停目標），建議啟用。</value>
+  </data>
+  <data name="UseFieldMouseoverOverridesInDefaultHealStack_Name" xml:space="preserve">
+    <value>將場景滑鼠懸停加入預設治療佇列</value>
+  </data>
+  <data name="UseFieldMouseoverOverridesInDefaultHealStack_recommendedValue" xml:space="preserve">
+    <value>按偏好</value>
+  </data>
+  <data name="UseFocusTargetOverrideInDefaultHealStack_defaultValue" xml:space="preserve">
+    <value>關</value>
+  </data>
+  <data name="UseFocusTargetOverrideInDefaultHealStack_helpMark" xml:space="preserve">
+    <value>在預設治療佇列中，將焦點目標加入到固定目標與軟目標之後；若存在存活焦點目標，將覆蓋佇列其餘部分。</value>
+  </data>
+  <data name="UseFocusTargetOverrideInDefaultHealStack_Name" xml:space="preserve">
+    <value>將焦點目標加入預設治療佇列</value>
+  </data>
+  <data name="UseFocusTargetOverrideInDefaultHealStack_recommendedValue" xml:space="preserve">
+    <value>按偏好</value>
+  </data>
+  <data name="UseLowestHPOverrideInDefaultHealStack_defaultValue" xml:space="preserve">
+    <value>關</value>
+  </data>
+  <data name="UseLowestHPOverrideInDefaultHealStack_helpMark" xml:space="preserve">
+    <value>將附近 HP% 最低的隊友加入預設治療佇列底部，僅覆蓋「自身」條目。</value>
+  </data>
+  <data name="UseLowestHPOverrideInDefaultHealStack_Name" xml:space="preserve">
+    <value>將最低 HP% 隊友加入預設治療佇列</value>
+  </data>
+  <data name="UseLowestHPOverrideInDefaultHealStack_recommendedValue" xml:space="preserve">
+    <value>按偏好</value>
+  </data>
+  <data name="UseLowestHPOverrideInDefaultHealStack_warningMark" xml:space="preserve">
+    <value>與其他 Default+ 選項不同，此項在多數其他重定向插件中並不存在。
+應與上方「重定向治療技能」設定配合使用！</value>
+  </data>
+  <data name="UseUIMouseoverOverridesInDefaultHealStack_defaultValue" xml:space="preserve">
+    <value>關</value>
+  </data>
+  <data name="UseUIMouseoverOverridesInDefaultHealStack_helpMark" xml:space="preserve">
+    <value>將 UI 滑鼠懸停目標加入預設治療佇列頂部；當你懸停任意隊伍成員 UI 時，會覆蓋其餘佇列。
+
+若你使用鍵鼠並啟用了「重定向治療技能」（或在 Redirect/Reaction 中配置了 UI 滑鼠懸停目標），建議啟用。</value>
+  </data>
+  <data name="UseUIMouseoverOverridesInDefaultHealStack_Name" xml:space="preserve">
+    <value>將 UI 滑鼠懸停加入預設治療佇列</value>
+  </data>
+  <data name="UseUIMouseoverOverridesInDefaultHealStack_recommendedValue" xml:space="preserve">
+    <value>按偏好</value>
+  </data>
+  <data name="MainUIOptions_Category" xml:space="preserve">
+    <value>主使用者介面選項</value>
+  </data>
+  <data name="RotationBehaviourOptions_Category" xml:space="preserve">
+    <value>循環行為選項</value>
+  </data>
+  <data name="TargetingOptions_Category" xml:space="preserve">
+    <value>目標選擇選項</value>
+  </data>
+  <data name="TroubleshootingOptions_Category" xml:space="preserve">
+    <value>故障排除選項</value>
+  </data>
+  <data name="AprilFools2026_Name" xml:space="preserve">
+    <value>2026 年愚人節專題</value>
+  </data>
+  <data name="AprilFools2026_helpMark" xml:space="preserve">
+    <value>當你在插件中無法獲得足夠的 MNK 時。</value>
+  </data>
+  <data name="AprilFools2026_recommendedValue" xml:space="preserve">
+    <value>關閉，除非您的名字以 Beep 開頭</value>
+  </data>
+  <data name="AprilFools2026_defaultValue" xml:space="preserve">
+    <value>繼續，因為這是你知道的那種日子</value>
+  </data>
+  <data name="TankbusterTTS_Name" xml:space="preserve">
+    <value>受檢測到死刑時播放 TTS</value>
+  </data>
+  <data name="TankbusterTTS_helpMark" xml:space="preserve">
+    <value>將會在檢測到死刑時播放語音提醒，內容中包含死刑目標。</value>
+  </data>
+  <data name="TankbusterTTS_recommendedValue" xml:space="preserve">
+    <value>按偏好</value>
+  </data>
+  <data name="TankbusterTTS_defaultValue" xml:space="preserve">
+    <value>關</value>
+  </data>
+  <data name="AoEDamageTTS_Name" xml:space="preserve">
+    <value>在檢測到到全場攻擊時播放 TTS</value>
+  </data>
+  <data name="AoEDamageTTS_helpMark" xml:space="preserve">
+    <value>每當檢測到分攤傷害/群體傷害施放時，就會進行語音提醒，內容包含目標名稱（如果適用）。</value>
+  </data>
+  <data name="AoEDamageTTS_recommendedValue" xml:space="preserve">
+    <value>按偏好</value>
+  </data>
+  <data name="AoEDamageTTS_defaultValue" xml:space="preserve">
+    <value>關</value>
+  </data>
+  <data name="TankbusterToast_Name" xml:space="preserve">
+    <value>在檢測到死刑時顯示彈出訊息</value>
+  </data>
+  <data name="TankbusterToast_helpMark" xml:space="preserve">
+    <value>每當檢測到死刑時，就會在螢幕上顯示一條訊息，包括它的目標名稱。</value>
+  </data>
+  <data name="TankbusterToast_recommendedValue" xml:space="preserve">
+    <value>按偏好</value>
+  </data>
+  <data name="TankbusterToast_defaultValue" xml:space="preserve">
+    <value>關</value>
+  </data>
+  <data name="AoEDamageToast_Name" xml:space="preserve">
+    <value>在檢測到群體傷害時顯示彈出訊息</value>
+  </data>
+  <data name="AoEDamageToast_helpMark" xml:space="preserve">
+    <value>每當檢測到分攤傷害/群體傷害時，都會在螢幕上顯示一條訊息，包括目標名稱（如果適用）。</value>
+  </data>
+  <data name="AoEDamageToast_recommendedValue" xml:space="preserve">
+    <value>按偏好</value>
+  </data>
+  <data name="AoEDamageToast_defaultValue" xml:space="preserve">
+    <value>關閉</value>
+  </data>
+  <data name="UseExperimentalHP_Name" xml:space="preserve">
+    <value>實驗性 HP 檢查功能</value>
+  </data>
+  <data name="UseExperimentalHP_helpMark" xml:space="preserve">
+    <value>這是一種評估目前 HP 值的新方式，利用預先取得的數值，在遊戲正確反映之前於內部更新生命值。
+
+因此，您可能會看到事情比預期更早發生，因為傷害與治療的數值比遊戲中顯示的更早產生。例如，一旦進入滑步詠唱時間窗，該法術的數值就已經知道了。
+
+這實際上最推薦給使用自動輪替的治療職業，以減少重複詠唱的治療。對於進攻職業，這會在致命一擊打出時立即切換自動輪替的目標，而不是等到目標被正式判定死亡。
+
+目前用於評估功能與自動輪替中的 HP% 檢查。</value>
+  </data>
+  <data name="UseExperimentalHP_recommendedValue" xml:space="preserve">
+    <value>偏好</value>
+  </data>
+  <data name="UseExperimentalHP_defaultValue" xml:space="preserve">
+    <value>關閉</value>
+  </data>
+  <data name="UseExperimentalHP_warningMark" xml:space="preserve">
+    <value>這是高度實驗性的功能，可能有非預期的行為。請保持警覺並回報。</value>
+  </data>
+  <data name="PenaltyPause_Name" xml:space="preserve">
+    <value>懲罰鎖定時間窗</value>
+  </data>
+  <data name="PenaltyPause_unitLabel" xml:space="preserve">
+    <value>秒</value>
+  </data>
+  <data name="PenaltyPause_helpMark" xml:space="preserve">
+    <value>當偵測到使用技能會受到懲罰的機制（例如火焰、加速炸彈、視線攻擊等）在結算前剩餘此時間時，將鎖定您快捷列上的連擊。
+
+部分機制可能會覆蓋此數值。
+
+設為 0 可停用。</value>
+  </data>
+  <data name="PenaltyPause_recommendedValue" xml:space="preserve">
+    <value>伺服器延遲越高，請設得越高</value>
+  </data>
+</root>

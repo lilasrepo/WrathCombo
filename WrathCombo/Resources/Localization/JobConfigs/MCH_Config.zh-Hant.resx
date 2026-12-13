@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="AlsoUse0Or1OnCooldown" xml:space="preserve">
+    <value>也在冷卻時使用 {0} / {1}</value>
+  </data>
+  <data name="BatteryThreshold" xml:space="preserve">
+    <value>電池閾值</value>
+  </data>
+  <data name="ChangesTo0Or1" xml:space="preserve">
+    <value>根據充能次數和上次使用的技能，變化為 {0} / {1}</value>
+  </data>
+  <data name="Early0Opener" xml:space="preserve">
+    <value>提前 {0} 起手循環</value>
+  </data>
+  <data name="Save0ForEvenWindows" xml:space="preserve">
+    <value>為2分鐘爆發視窗儲存{0}。這將導致溢位！</value>
+  </data>
+  <data name="SaveForEvenWindows" xml:space="preserve">
+    <value>為2分鐘視窗保留</value>
+  </data>
+  <data name="StopUsingToolsBelowHpPercentage" xml:space="preserve">
+    <value>當目標 HP% 低於或等於此值時停止使用工具（設為0可停用此檢查）</value>
+  </data>
+  <data name="Use0EveryMinute" xml:space="preserve">
+    <value>每1分鐘/每當你的最高等級工具技能冷卻結束時使用 {0}</value>
+  </data>
+  <data name="UseEarly0Opener" xml:space="preserve">
+    <value>使用早期 {0} 的100級起手循環</value>
+  </data>
+  <data name="UseEveryMinute" xml:space="preserve">
+    <value>每1分鐘使用</value>
+  </data>
+  <data name="UseQueenOutsideOfBoss" xml:space="preserve">
+    <value>非首領戰，在此電池閾值下使用 {0}。</value>
+  </data>
+  <data name="NotRecommended" xml:space="preserve">
+    <value>不建議使用！
+僅適用於深層迷宮中的單拉。
+僅在等級 92 以前有效。</value>
+  </data>
+</root>

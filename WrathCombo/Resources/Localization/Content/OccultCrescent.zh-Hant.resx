@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Add0Or1PriorUsing2" xml:space="preserve">
+    <value>在使用 {2} 之前新增 {0} 或 {1}</value>
+  </data>
+  <data name="AtLeast1PartyMember" xml:space="preserve">
+    <value>需要至少1名隊員</value>
+  </data>
+  <data name="AveragePartyHPLessOrEqual" xml:space="preserve">
+    <value>隊伍平均 HP% 小於或等於：</value>
+  </data>
+  <data name="NotAdvised" xml:space="preserve">
+    <value>在大多數情況下不推薦！</value>
+  </data>
+  <data name="Requires0Or1ToUse2" xml:space="preserve">
+    <value>需要 {0} 或 {1} 才能使用 {2}</value>
+  </data>
+  <data name="SliderShouldBeLow" xml:space="preserve">
+    <value>如果使用，滑塊值應設定得相當低！</value>
+  </data>
+  <data name="VeryCostly" xml:space="preserve">
+    <value>這是一個非常昂貴的功能！</value>
+  </data>
+  <data name="BuffOnlyNotRecommended" xml:space="preserve">
+    <value>許多職業沒有能定期維持的自身增益，許多爆發階段無法塞入額外的幻影技能，而且許多幻影技能的啟用頻率比這個選項會用到的還要高！</value>
+  </data>
+  <data name="Costly" xml:space="preserve">
+    <value>這是一個耗費效能的功能！</value>
+  </data>
+  <data name="BuffOnlyDont" xml:space="preserve">
+    <value>若您不是會自行定期施放傷害增益的職業，或在 OC 中沒有組隊，則此選項會略過使用幻影技能，直到偵測到爆發時機為止（無增益的職業可能永遠不會偵測到）！</value>
+  </data>
+  <data name="BuffOnlyList" xml:space="preserve">
+    <value>僅有 暗黑騎士、騎士、戰士、占星術師、武僧、龍騎士、忍者、吟遊詩人 可能適合使用此選項</value>
+  </data>
+</root>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Add0WhenAvailableRespectManualCharge" xml:space="preserve">
+    <value>可用時新增 {0}。保留手動 {0} 充能。</value>
+  </data>
+  <data name="AddRangeCheckFor0" xml:space="preserve">
+    <value>為 {0} 新增射程判定，使其僅在射程內時使用。</value>
+  </data>
+  <data name="AddRangeCheckFor0And1" xml:space="preserve">
+    <value>為 {0} 和 {1} 新增射程檢查，使其僅在範圍內時使用。</value>
+  </data>
+  <data name="DisableRangeCheckFor0" xml:space="preserve">
+    <value>停用 {0} 的範圍檢查，因此即使未選中目標也會使用。</value>
+  </data>
+  <data name="DisableRangeCheckFor0And1" xml:space="preserve">
+    <value>停用 {0} 和 {1} 的射程判定，因此即使未選擇目標也會使用它們。</value>
+  </data>
+  <data name="Forces0Or1ForBuffs" xml:space="preserve">
+    <value>如果 buff 需要重新應用，則強制使用 {0} 或 {1}。</value>
+  </data>
+  <data name="HPPThresholdWheneverAvailableBossesOnly" xml:space="preserve">
+    <value>設定一個 HP% 閾值，以便在可用時使用 {0}。（僅首領戰）</value>
+  </data>
+  <data name="Replace0WithFullCombo" xml:space="preserve">
+    <value>將 {0} 替換為完整的祖靈之牙 - 祖靈之蛇連擊。</value>
+  </data>
+  <data name="WillHoldLastChargeOf0For1" xml:space="preserve">
+    <value>即使在通常GCD無法滿足方向指定時，也會保留 {0} 的最後一層充能用於配合 {1}。
+如果上方滑塊設定為1，則不會將剩餘充能用於 {1} ，而是留作手動使用。</value>
+  </data>
+</root>

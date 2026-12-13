@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Hover_AutoMode" xml:space="preserve">
+    <value>將此功能加入自動循環。
+自動循環會自動使用該功能中選定的技能，讓你專注於走位。可在「自動循環」頁面中配置設定。</value>
+  </data>
+  <data name="Hover_Retargetting_ControllingSetting" xml:space="preserve">
+    <value>控制該技能是否重定向的設定是：</value>
+  </data>
+  <data name="Hover_Retargetting_IsRetargetted" xml:space="preserve">
+    <value>該功能的技能會被重定向</value>
+  </data>
+  <data name="Hover_Retargetting_Line2" xml:space="preserve">
+    <value>該功能中的技能會自動
+重定向到開發者認為的最佳目標
+（適用時遵循 The Balance 指南）。</value>
+  </data>
+  <data name="Hover_Retargetting_Line3" xml:space="preserve">
+    <value>若使用 Redirect、Reaction 等插件且配置
+影響到該技能，可能會發生衝突並導致問題。</value>
+  </data>
+  <data name="Hover_Retargetting_MaybeRetargetted" xml:space="preserve">
+    <value>該功能的技能可能會被重定向。</value>
+  </data>
+  <data name="Info_BLUAllGoodSpells" xml:space="preserve">
+    <value>所有必需技能均已啟用！</value>
+  </data>
+  <data name="Label_AutoMode" xml:space="preserve">
+    <value>自動模式</value>
+  </data>
+  <data name="Label_ConflictsWith" xml:space="preserve">
+    <value>衝突於：</value>
+  </data>
+  <data name="Info_pvpActionReplacingWarning" xml:space="preserve">
+    <value>設定中已停用技能替換！PvP 連擊將無法使用！</value>
+  </data>
+  <data name="Info_pvpAutoRotationWarning" xml:space="preserve">
+    <value>PvP 不支援自動循環。</value>
+  </data>
+  <data name="Info_pvpDesc" xml:space="preserve">
+    <value>這些是 PvP 功能，僅在啟用 PvP 的區域生效。</value>
+  </data>
+  <data name="Info_pvpNothing" xml:space="preserve">
+    <value>沒有匹配你的搜尋結果。</value>
+  </data>
+  <data name="Info_SelectAJob" xml:space="preserve">
+    <value>請從下方選擇一個職業以啟用並配置其功能。</value>
+  </data>
+  <data name="Warning_BLUMissingSpells" xml:space="preserve">
+    <value>缺少已啟用技能：</value>
+  </data>
+  <data name="Warning_BLUNoSpells" xml:space="preserve">
+    <value>未啟用任何必需技能：</value>
+  </data>
+  <data name="Warning_DisabledDueToUpdate" xml:space="preserve">
+    <value>因版本更新已停用</value>
+  </data>
+  <data name="Warning_EquipJobStone" xml:space="preserve">
+    <value>請裝備職業水晶以重新解鎖功能。</value>
+  </data>
+  <data name="Button_Back" xml:space="preserve">
+    <value>返回</value>
+  </data>
+  <data name="Checkbox_searchDescriptionText" xml:space="preserve">
+    <value>描述</value>
+  </data>
+  <data name="Search_searchHintText" xml:space="preserve">
+    <value>選項名稱、ID、內部名稱、描述等</value>
+  </data>
+  <data name="Label_searchLabelText" xml:space="preserve">
+    <value>搜尋：</value>
+  </data>
+  <data name="Hover_BurstToggle" xml:space="preserve">
+    <value>將此選項加入或移出以 `/wrath burst custom` 切換的選項清單</value>
+  </data>
+  <data name="IncludedBurst" xml:space="preserve">
+    <value>此選項目前包含在爆發切換中。</value>
+  </data>
+  <data name="ExcludedBurst" xml:space="preserve">
+    <value>此選項目前*不*包含在爆發切換中。</value>
+  </data>
+</root>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Bozja" xml:space="preserve">
+    <value>博茲雅</value>
+  </data>
+  <data name="Content" xml:space="preserve">
+    <value>內容</value>
+  </data>
+  <data name="DOL" xml:space="preserve">
+    <value>大地使者</value>
+  </data>
+  <data name="Job Roles" xml:space="preserve">
+    <value>職業職能</value>
+  </data>
+  <data name="Normal" xml:space="preserve">
+    <value>普通</value>
+  </data>
+  <data name="Occult Crescent" xml:space="preserve">
+    <value>新月島</value>
+  </data>
+  <data name="Replaces" xml:space="preserve">
+    <value>替換</value>
+  </data>
+  <data name="Roles and Content" xml:space="preserve">
+    <value>職能與內容</value>
+  </data>
+  <data name="Setting" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="Variant" xml:space="preserve">
+    <value>多變</value>
+  </data>
+  <data name="Variant Dungeons" xml:space="preserve">
+    <value>多變迷宮</value>
+  </data>
+  <data name="Or" xml:space="preserve">
+    <value>或</value>
+  </data>
+  <data name="Raise" xml:space="preserve">
+    <value>復活</value>
+  </data>
+  <data name="DPS" xml:space="preserve">
+    <value>進攻職業</value>
+  </data>
+  <data name="Healer" xml:space="preserve">
+    <value>治療職業</value>
+  </data>
+  <data name="Miscellaneous" xml:space="preserve">
+    <value>其他</value>
+  </data>
+  <data name="Tank" xml:space="preserve">
+    <value>防護職業</value>
+  </data>
+  <data name="Deep_Dungeon" xml:space="preserve">
+    <value>深層迷宮</value>
+  </data>
+</root>

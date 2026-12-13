@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Add0/1Finishers" xml:space="preserve">
+    <value>加入 {0}／{1} 結尾技能</value>
+  </data>
+  <data name="RDMFirstGCDOpener" xml:space="preserve">
+    <value>早期增益起手</value>
+  </data>
+  <data name="RDMFirstGCDOpenerWarning" xml:space="preserve">
+    <value>必須使用倒數。於下方設定預計在倒數幾秒時施放 {0}。{1} 會被封鎖，直到倒數 6 秒。</value>
+  </data>
+  <data name="RDMFirstGCDOpenerWarningTimer" xml:space="preserve">
+    <value>開始起手的倒數時間</value>
+  </data>
+  <data name="RDMOpenerTimeoutWarning" xml:space="preserve">
+    <value>起手失敗逾時（於設定分頁）必須設為 5 秒以上，起手才能運作，因為首個法術的詠唱時間較長。</value>
+  </data>
+  <data name="RDMOpenerWarning" xml:space="preserve">
+    <value>起手失敗逾時（於設定分頁）必須設為 5 秒以上，起手才能運作，因為首個法術的詠唱時間較長。</value>
+  </data>
+  <data name="RDMGapCloserOpener" xml:space="preserve">
+    <value>突進調整後的標準起手</value>
+  </data>
+  <data name="PullWith0/1" xml:space="preserve">
+    <value>以 {0}／{1} 開怪</value>
+  </data>
+  <data name="StartsWith0/1" xml:space="preserve">
+    <value>若在非戰鬥中，以 {0}／{1} 開始。</value>
+  </data>
+  <data name="AutoRotationWarning2" xml:space="preserve">
+    <value>自動輪替不會自動開始近戰連擊</value>
+  </data>
+  <data name="AutoRotationWarning1" xml:space="preserve">
+    <value>警告：{0} 未啟用。</value>
+  </data>
+  <data name="DynamicallySwitchTo0" xml:space="preserve">
+    <value>動態切換為 {0}</value>
+  </data>
+  <data name="SwitchToBlack" xml:space="preserve">
+    <value>黑魔元較低時切換為 {0}。</value>
+  </data>
+  <data name="SwitchToWhite" xml:space="preserve">
+    <value>白魔元較低時切換為 {0}。</value>
+  </data>
+</root>

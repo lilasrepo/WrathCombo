@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="PlacesEarthlyStarInTheOpener" xml:space="preserve">
+    <value>在起手循環中加入 {0}。</value>
+  </data>
+  <data name="DoesNotUseEarthlyStarInTheOpener" xml:space="preserve">
+    <value>不在起手循環中加入 {0}。</value>
+  </data>
+  <data name="OverwriteNonDPSCards" xml:space="preserve">
+    <value>覆蓋非 DPS 卡牌</value>
+  </data>
+  <data name="WillDrawEvenIfYouHaveHealingCardsRemaining" xml:space="preserve">
+    <value>即使還有治療卡剩餘，也會執行抽卡。</value>
+  </data>
+  <data name="FollowsNormalTargetingPlan" xml:space="preserve">
+    <value>遵循正常目標選擇方案</value>
+  </data>
+  <data name="PlacesAtOwnFeetOnly" xml:space="preserve">
+    <value>僅在自己腳下放置</value>
+  </data>
+  <data name="UseWhenTargetIsAtOrBelowHP0NeverDetonateEarly100DetonateASAP" xml:space="preserve">
+    <value>當目標 HP% 小於等於該值時使用（0% = 不提前引爆，100% = 立即引爆）。</value>
+  </data>
+  <data name="Standard0Priority" xml:space="preserve">
+    <value>標準 {0} 優先順序：</value>
+  </data>
+  <data name="Emergency0Priority" xml:space="preserve">
+    <value>緊急 {0} 優先順序:</value>
+  </data>
+  <data name="AlternativeAoEModeLeaves0AloneForManualHoTs" xml:space="preserve">
+    <value>替代 AoE 模式。保留 {0} 用於手動持續治療。</value>
+  </data>
+  <data name="AlsoRetargetManuallyUsedCards" xml:space="preserve">
+    <value>同時重定向手動使用的卡牌</value>
+  </data>
+  <data name="WillAlsoAutomaticallyTargetCardsThatYouManuallyUseAsInThoseOutsideOfYourDamageRotations" xml:space="preserve">
+    <value>也會自動為目標選擇手動使用的卡牌，即那些不在輸出循環中的卡牌。</value>
+  </data>
+  <data name="TargetOverrides" xml:space="preserve">
+    <value>目標覆蓋:</value>
+  </data>
+  <data name="NoOverride" xml:space="preserve">
+    <value>不覆蓋</value>
+  </data>
+  <data name="HardTargetOverride" xml:space="preserve">
+    <value>硬目標覆蓋</value>
+  </data>
+  <data name="UIMouseOverOverride" xml:space="preserve">
+    <value>UI滑鼠懸停覆蓋</value>
+  </data>
+  <data name="AnyMouseoverOverride" xml:space="preserve">
+    <value>所有滑鼠懸停覆蓋</value>
+  </data>
+  <data name="FocusTargetOverrideWhenCorrectRole" xml:space="preserve">
+    <value>焦點目標覆蓋（僅當角色正確時）</value>
+  </data>
+  <data name="NoOverrideDesc" xml:space="preserve">
+    <value>不會通過任何手動輸入覆蓋自動的隊友目標可行性檢查。  
+卡牌將根據「The Balance」的優先順序和狀態檢查進行分配  
+（例如避免重複發放同種卡牌，以及不會發給有傷害降低 debuff 的目標等）。</value>
+  </data>
+  <data name="HardTargetOverrideDesc" xml:space="preserve">
+    <value>如果有一個硬鎖定目標在射程內且沒有受到傷害降低或衰弱效果，則覆蓋目前選擇。</value>
+  </data>
+  <data name="UIMouseOverOverrideDesc" xml:space="preserve">
+    <value>如果存在處於射程內且沒有傷害降低或衰弱狀態的UI滑鼠懸停目標，則覆蓋目前選擇。</value>
+  </data>
+  <data name="AnyMouseoverOverrideDesc" xml:space="preserve">
+    <value>根據UI、名牌或模型滑鼠懸停目標（按此順序）覆蓋目前選擇，前提是該目標在範圍內且沒有傷害降低或衰弱狀態。</value>
+  </data>
+  <data name="FocusTargetOverrideWhenCorrectRoleDesc" xml:space="preserve">
+    <value>如果目標在範圍內，且沒有傷害降低或衰弱狀態，並且是太陽神之衡對應的近戰職業，是戰爭神之槍對應的遠端職業（包括治療職業），則用焦點目標覆蓋目前選擇。</value>
+  </data>
+  <data name="OptionsToTryToRetarget0ToBeforeSelf" xml:space="preserve">
+    <value>嘗試將 {0} 重定向到自身之前的選項:</value>
+  </data>
+  <data name="WillPlaceAtHardTargetIfEnemy" xml:space="preserve">
+    <value>如果敵人是硬目標，則在其位置放置</value>
+  </data>
+  <data name="WillPlaceAtHardTargetIfAlly" xml:space="preserve">
+    <value>如果目標是友方，則放置在硬目標位置。</value>
+  </data>
+  <data name="WillAdd0ForMoreMitigation" xml:space="preserve">
+    <value>將新增 {0} 以增加減傷。</value>
+  </data>
+  <data name="WillAdd0ToTopOffTargetsHealth" xml:space="preserve">
+    <value>將使用 {0} 來補滿目標的生命值。</value>
+  </data>
+  <data name="TargetHPToUse0Below" xml:space="preserve">
+    <value>目標 HP% 低於此值時使用 {0}</value>
+  </data>
+</root>

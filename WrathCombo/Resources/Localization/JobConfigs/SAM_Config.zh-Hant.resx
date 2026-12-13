@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Add0IfSeneiNotUnlocked" xml:space="preserve">
+    <value>如果 {1} 未解鎖，則將 {0} 新增到循環中。</value>
+  </data>
+  <data name="DelaySavageBlade" xml:space="preserve">
+    <value>通過將你的按鈕替換為 {0} 來強制延遲。</value>
+  </data>
+  <data name="HPPercentKenki" xml:space="preserve">
+    <value>不保留劍氣的 HP% 閾值</value>
+  </data>
+  <data name="HPPercentMeikyo" xml:space="preserve">
+    <value>在冷卻時使用 {0} 的 HP% 閾值。</value>
+  </data>
+  <data name="Include2x0" xml:space="preserve">
+    <value>包含2次 {0}</value>
+  </data>
+  <data name="IncludeBoth0" xml:space="preserve">
+    <value>包括 {0} 的兩種用法</value>
+  </data>
+  <data name="KenkiAmount" xml:space="preserve">
+    <value>劍氣量</value>
+  </data>
+  <data name="KenkiOvercapAmount" xml:space="preserve">
+    <value>當劍気達到設定值或以上時消耗。</value>
+  </data>
+  <data name="KenkiOvercapProtection" xml:space="preserve">
+    <value>劍気溢位保護</value>
+  </data>
+  <data name="PrioBuffUpkeepDesc" xml:space="preserve">
+    <value>在消耗閃之前，會優先保持兩種增益。</value>
+  </data>
+  <data name="PrioSenGen" xml:space="preserve">
+    <value>優先生成閃</value>
+  </data>
+  <data name="PrioSenGenDesc" xml:space="preserve">
+    <value>將在檢查增益之前優先生成全部 3 個閃。</value>
+  </data>
+  <data name="SecondsDelayFromFirstStep" xml:space="preserve">
+    <value>從第一個 {0} 到下一步的延遲秒數（懸停檢視詳情）</value>
+  </data>
+  <data name="SkipBoth" xml:space="preserve">
+    <value>跳過兩者</value>
+  </data>
+  <data name="SkipBothUsageOf0" xml:space="preserve">
+    <value>跳過起手循環中 {0} 的兩次使用。</value>
+  </data>
+  <data name="SkipFirst" xml:space="preserve">
+    <value>跳過第一次</value>
+  </data>
+  <data name="SkipFirstUseOf0" xml:space="preserve">
+    <value>在起手循環中跳過{0}的第一次使用，保留第二次。</value>
+  </data>
+  <data name="SkipSecond" xml:space="preserve">
+    <value>跳過第二次</value>
+  </data>
+  <data name="SkipSecondUseOf0" xml:space="preserve">
+    <value>跳過起手循環中 {0} 的第二次使用，保留第一次。</value>
+  </data>
+  <data name="Add0And1WhenNotMoving" xml:space="preserve">
+    <value>當你不移動時新增 {0} 和 {1}。</value>
+  </data>
+</root>

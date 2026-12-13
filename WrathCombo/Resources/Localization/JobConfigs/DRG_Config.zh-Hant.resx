@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="AddChaosCombo" xml:space="preserve">
+    <value>新增櫻花連擊</value>
+  </data>
+  <data name="AddChaosComboWhenApplicable" xml:space="preserve">
+    <value>條件滿足時新增櫻花連擊。</value>
+  </data>
+  <data name="AddMirageDiveUnderLOTD" xml:space="preserve">
+    <value>當處於 {1} 時，將 {0} 新增到循環中。  
+在 2.50 GCD 下效果最佳。</value>
+  </data>
+  <data name="BurstMirageDuringLoTD" xml:space="preserve">
+    <value>在 {1} 期間爆發 {0}</value>
+  </data>
+</root>
