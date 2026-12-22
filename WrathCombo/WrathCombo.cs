@@ -177,7 +177,7 @@ public sealed partial class WrathCombo : IDalamudPlugin
     /// <summary> Initializes a new instance of the <see cref="WrathCombo"/> class. </summary>
     /// <param name="pluginInterface"> Dalamud plugin interface. </param>
     public WrathCombo(IDalamudPluginInterface pluginInterface)
-    {
+    { TcMenu.Init(pluginInterface);
         P = this;
         pluginInterface.Create<Service>();
         ECommonsMain.Init(pluginInterface, this, Module.All);

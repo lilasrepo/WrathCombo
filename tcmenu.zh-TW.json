@@ -1,0 +1,16 @@
+{
+  "project": "WrathCombo",
+  "hook": {
+    "file": "WrathCombo/WrathCombo.cs",
+    "after": "public WrathCombo(IDalamudPluginInterface pluginInterface)\n    {",
+    "expr": "pluginInterface"
+  },
+  "Punchline": {
+    "en": "Condenses combos and mutually exclusive abilities onto a single button - and then some.",
+    "zh": "把連擊與不會同時使用的技能整合到一個按鍵，而且不只如此。"
+  },
+  "Description": {
+    "en": "Condenses combos and mutually exclusive abilities onto a single button - and then some.",
+    "zh": "把連擊與不會同時使用的技能整合到一個按鍵，而且不只如此。"
+  }
+}
