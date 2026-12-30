@@ -136,7 +136,7 @@ namespace WrathCombo.Window
                 "ko" => Ko,
                 "no" => No,
                 "ru" => Ru,
-                "zh" => Zh,
+                "zh" => Tw, // TC: Dalamud reports "zh" on a Traditional Chinese Windows when no language was chosen
                 "tw" => Tw,
                 _ => En // handles "en" and any unexpected codes by falling back to English
             };
