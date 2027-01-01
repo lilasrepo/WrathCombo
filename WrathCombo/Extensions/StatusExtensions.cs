@@ -207,7 +207,9 @@ namespace WrathCombo.Extensions
                     return false;
 
                 //Check to see if it's a buff or debuff and therefore if the target is suitable for the status
-                var status = Svc.Data.GetExcelSheet<Lumina.Excel.Sheets.Status>().GetRow(statusId);
+                // porting-note(api13): later phantom jobs use statuses TC does not have
+                if (!Svc.Data.GetExcelSheet<Lumina.Excel.Sheets.Status>().TryGetRow(statusId, out var status))
+                    return false;
                 if ((chara.IsHostile() && status.StatusCategory != 2) || (chara.IsFriendly() && status.StatusCategory != 1))
                     return false;
 

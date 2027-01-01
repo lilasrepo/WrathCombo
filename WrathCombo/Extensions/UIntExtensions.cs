@@ -21,14 +21,15 @@ internal static class UIntExtensions
     internal static float ActionRange(this uint value) =>
         ActionManager.GetActionRange(value);
 
+    // porting-note(api13): retargeted actions can be newer than TC (Occult Raise); a missing row must not throw
     internal static bool IsGroundTargeted(this uint value) =>
-        ActionSheet.FirstOrDefault(x => x.Value.RowId == value).Value.TargetArea;
+        ActionSheet.TryGetValue(value, out var sheet) && sheet.TargetArea;
 
     internal static bool IsEnemyTargetable(this uint value) =>
-        ActionSheet.FirstOrDefault(x => x.Value.RowId == value).Value.CanTargetHostile;
+        ActionSheet.TryGetValue(value, out var sheet) && sheet.CanTargetHostile;
 
     internal static bool IsFriendlyTargetable(this uint value) =>
-        ActionSheet.FirstOrDefault(x => x.Value.RowId == value).Value.CanTargetAlly;
+        ActionSheet.TryGetValue(value, out var sheet) && sheet.CanTargetAlly;
 
     internal static string TraitName(this uint value) => ActionAndStatusLocalization.GetTraitName(value);
 }
